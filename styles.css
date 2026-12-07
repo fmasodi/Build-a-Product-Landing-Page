@@ -1,0 +1,328 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  background-color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  color: #243b53;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Fixed header */
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 80px;
+  background-color: #172554;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  box-shadow: 0 3px 10px #94a3b8;
+}
+
+/* Product logo */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+#header-img {
+  width: 55px;
+  height: auto;
+  background-color: white;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+/* Navigation */
+
+#nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #93c5fd;
+}
+
+/* Main content */
+
+main {
+  padding-top: 90px;
+}
+
+section {
+  padding: 50px 25px;
+  text-align: center;
+}
+
+h2 {
+  color: #174ea6;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* Hero section */
+
+.hero {
+  background-image: linear-gradient(
+    135deg, #172554, #2563eb
+  );
+  color: white;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 18px;
+}
+
+/* Subscription form */
+
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+#form label {
+  font-weight: bold;
+}
+
+#email {
+  width: 350px;
+  max-width: 100%;
+  padding: 15px;
+  border: 2px solid #93c5fd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#submit {
+  background-color: #facc15;
+  color: #172554;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: #eab308;
+}
+
+/* Product features */
+
+.feature-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background-color: white;
+  width: 250px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #cbd5e1;
+}
+
+.feature-card h3 {
+  color: #174ea6;
+}
+
+/* Product video */
+
+#how-it-works {
+  background-color: #dbeafe;
+}
+
+#video {
+  width: 700px;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* Pricing plans */
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: white;
+  width: 280px;
+  padding: 25px;
+  border: 2px solid #cbd5e1;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px #cbd5e1;
+}
+
+.pricing-card h3 {
+  color: #174ea6;
+  font-size: 22px;
+}
+
+.featured {
+  border: 3px solid #2563eb;
+  background-color: #eff6ff;
+}
+
+.price {
+  font-size: 40px;
+  font-weight: bold;
+  color: #172554;
+  margin: 10px 0;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pricing-card li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Product buttons */
+
+.buy-button {
+  display: inline-block;
+  background-color: #174ea6;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.buy-button:hover {
+  background-color: #172554;
+}
+
+/* Contact section */
+
+#contact {
+  background-color: #dbeafe;
+}
+
+/* Footer */
+
+footer {
+  background-color: #172554;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 4px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+  #header {
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  #nav-bar {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  main {
+    padding-top: 150px;
+  }
+
+  html {
+    scroll-padding-top: 160px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .feature-card,
+  .pricing-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
